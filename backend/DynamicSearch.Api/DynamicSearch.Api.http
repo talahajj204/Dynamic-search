@@ -1,0 +1,6 @@
+@DynamicSearch.Api_HostAddress = http://localhost:5201
+
+GET {{DynamicSearch.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

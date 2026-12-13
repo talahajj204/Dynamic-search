@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+
+<defs>
+  <radialGradient id="bg">
+    <stop offset="0%" stop-color="#f5f9ff"/>
+    <stop offset="55%" stop-color="#dfecfc"/>
+    <stop offset="100%" stop-color="#a0caf3"/>
+  </radialGradient>
+
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#b8dcff"/>
+    <stop offset="100%" stop-color="#3689e2"/>
+  </linearGradient>
+
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#ffffff" stop-opacity=".85"/>
+    <stop offset="100%" stop-color="#c2ddfa" stop-opacity=".45"/>
+  </linearGradient>
+
+  <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#438fdf" stop-opacity=".8"/>
+    <stop offset="100%" stop-color="#c1dfff" stop-opacity=".1"/>
+  </linearGradient>
+
+  <filter id="shadow">
+    <feDropShadow dx="0" dy="12" stdDeviation="12"
+      flood-color="#307ac5" flood-opacity=".22"/>
+  </filter>
+</defs>
+
+<rect width="1600" height="900" fill="url(#bg)"/>
+
+<!-- Top waves -->
+<path d="M0 0 H350 Q220 190 0 230Z"
+  fill="#90bff0" opacity=".55"/>
+
+<path d="M0 0 H240 Q210 155 0 175Z"
+  fill="url(#blue)" stroke="#dceeff"/>
+
+<!-- Search box -->
+<g transform="translate(55 260) rotate(12)" filter="url(#shadow)">
+  <rect width="365" height="110" rx="25"
+    fill="url(#glass)" stroke="white" stroke-width="3"/>
+
+  <circle cx="65" cy="50" r="22"
+    fill="none" stroke="#559ce2" stroke-width="6"/>
+
+  <path d="M81 67 L103 89"
+    stroke="#559ce2" stroke-width="7" stroke-linecap="round"/>
+</g>
+
+<!-- Left analytics bars -->
+<g fill="url(#bars)">
+  <rect x="40" y="620" width="34" height="170" rx="6"/>
+  <rect x="98" y="590" width="34" height="200" rx="6"/>
+  <rect x="156" y="555" width="34" height="235" rx="6"/>
+  <rect x="214" y="515" width="34" height="275" rx="6"/>
+  <rect x="272" y="475" width="34" height="315" rx="6"/>
+</g>
+
+<!-- Right reporting panel -->
+<g transform="translate(1230 280) rotate(-10)" filter="url(#shadow)">
+
+  <rect width="390" height="355" rx="22"
+    fill="url(#glass)" stroke="white" stroke-width="2"/>
+
+  <g stroke="#a6c9ef" stroke-width="9" stroke-linecap="round">
+    <path d="M30 40 H170"/>
+    <path d="M30 65 H120"/>
+  </g>
+
+  <g fill="url(#blue)" opacity=".7">
+    <rect x="30" y="220" width="25" height="45" rx="4"/>
+    <rect x="75" y="195" width="25" height="70" rx="4"/>
+    <rect x="120" y="165" width="25" height="100" rx="4"/>
+    <rect x="165" y="135" width="25" height="130" rx="4"/>
+    <rect x="210" y="105" width="25" height="160" rx="4"/>
+    <rect x="255" y="75" width="25" height="190" rx="4"/>
+    <rect x="300" y="40" width="25" height="225" rx="4"/>
+  </g>
+
+  <path d="M25 320 L80 290 L130 310 L190 270 L240 280 L330 230"
+    fill="none" stroke="#7eb7ec" stroke-width="4"/>
+</g>
+
+<!-- Magnifying glass -->
+<g filter="url(#shadow)">
+  <circle cx="1435" cy="565" r="82"
+    fill="#d8ecff" fill-opacity=".45"
+    stroke="#176dca" stroke-width="13"/>
+
+  <circle cx="1435" cy="565" r="70"
+    fill="none" stroke="#a4d2ff" stroke-width="4"/>
+
+  <path d="M1495 625 L1555 690"
+    stroke="#176dca" stroke-width="25"
+    stroke-linecap="round"/>
+</g>
+
+<!-- Floating squares -->
+<g fill="#8bbcf0" opacity=".3">
+  <rect x="240" y="250" width="42" height="42" rx="5"/>
+  <rect x="1420" y="135" width="52" height="52" rx="6"/>
+  <rect x="1385" y="195" width="25" height="25" rx="4"/>
+  <rect x="345" y="690" width="40" height="48" rx="5"/>
+</g>
+
+<!-- Bottom waves -->
+<path d="M0 685 Q430 900 800 900 H0Z"
+  fill="#e4f2ff" opacity=".8"/>
+
+<path d="M0 750 Q380 900 640 900 H0Z"
+  fill="#8dbff2" opacity=".65"/>
+
+<path d="M1600 730 Q1350 680 1050 900 H1600Z"
+  fill="#9bc9f7"/>
+
+<path d="M1600 780 Q1390 720 1210 900 H1600Z"
+  fill="url(#blue)" opacity=".8"/>
+
+</svg>

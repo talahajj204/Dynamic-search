@@ -1,0 +1,30 @@
+*.bak
+.env
+.env.*
+**/bin/
+**/obj/
+**/node_modules/
+.DS_Store
+appsettings.Development.json
+
+# Backend sensitive configurations
+appsettings.json
+appsettings.*.json
+!appsettings.Example.json
+
+# Frontend build
+**/dist/
+**/.vite/
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+
+# Database backups
+*.mdf
+*.ldf
+*.bacpac
+
+# Logs
+*.log
